@@ -22,11 +22,11 @@ export async function deposit(details: PaymentDetails): Promise<string> {
   );
   const bank2 = new BankingService('bank2.example.com');
   // Uncomment lines 25-29 and comment lines 30-34 to simulate an unknown failure
-  // return await bank2.depositThatFails(
-  //   details.targetAccount,
-  //   details.amount,
-  //   details.referenceId
-  // );
+  //  return await bank2.depositThatFails(
+  //    details.targetAccount,
+  //    details.amount,
+  //    details.referenceId
+  //  );
   return await bank2.deposit(
     details.targetAccount,
     details.amount,
